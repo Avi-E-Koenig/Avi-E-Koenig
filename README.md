@@ -1,8 +1,7 @@
 <!-- Avi-E-Koenig/Avi-E-Koenig profile README. Keep assets/ paths relative. -->
-<!-- TODO(avi): fill every TODO below with real facts before publishing. -->
 
 <div align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Avi E. Koenig, full-stack developer: web apps, browser extensions and small tools that fix annoying problems" />
+  <img src="./assets/hero.svg" width="100%" alt="Avi E. Koenig, senior backend-oriented full-stack developer: production systems, integrations and tools that fix real problems" />
 </div>
 
 <p align="center">
@@ -17,11 +16,13 @@
 
 ## 01 / About
 
-I'm a full-stack developer who has been shipping on GitHub since 2015. <!-- TODO(avi): current role / employer / city, one line --> I like work where the frontend, the backend and the people using it all have to be happy at once.
+I'm a **senior backend-oriented full-stack developer** with 8+ years across product teams and consulting. I build and evolve production systems (internal products, integrations and legacy modernization) with a focus on correctness, maintainability and predictable delivery.
+
+My favourite kind of problem: walk into an existing system, understand how it really behaves, then improve it safely.
 
 Lately I've been building **agentic development workflows**: several AI coding agents running in parallel across machines, coordinated with worktrees, CI gates and human review, so the speed goes up and the quality doesn't go down.
 
-<!-- TODO(avi): one concrete, verifiable outcome, e.g. "cut X from Y to Z" or "used by N teams" -->
+**Flagship:** as the sole developer, I digitized a 50-year-old metal-cladding and CNC manufacturer over ~18 months: a Priority-ERP-integrated manufacturing execution system with a real-time Hebrew/RTL shop-floor PWA, CNC nesting with ERP write-back, OCR and barcode services, and CI/CD. It is now the system of record for ~50 people, from management to the shop floor. [Read the case study →](https://personal-site-mk2.vercel.app/case-studies)
 
 <a id="shipped"></a>
 
@@ -36,13 +37,12 @@ Slack detects Hebrew text, then forces it left-aligned anyway. Slack RTL undoes 
 
 ### [CNC Nesting Optimizer](https://github.com/Avi-E-Koenig/cnc-nesting-optimizer) · manufacturing tool
 
-Packs rectangular parts onto stock sheets to cut waste, then renders the cutting plan as a print-ready PDF.
+Packs rectangular parts onto stock sheets to cut waste, then renders the cutting plan as a print-ready PDF. A standalone take on the nesting engine behind the factory system above.
 
 `Python` · `rectpack` · `PDF generation`
 
 ### [Frontend Mentor practice](https://www.frontendmentor.io/profile/Avi-E-Koenig) · pixel-accurate UI
 
-<!-- TODO(avi): confirm the Frontend Mentor profile URL, or link one showcase repo/page that collects the challenges -->
 A run of design-to-code challenges built from Figma tokens with semantic HTML, Sass (CUBE CSS) and TypeScript, focused on accessibility and responsive layout.
 
 `HTML` · `Sass` · `TypeScript` · `Accessibility`
@@ -53,12 +53,10 @@ A run of design-to-code challenges built from Figma tokens with semantic HTML, S
 
 | Area | Tools |
 |---|---|
-| Frontend | TypeScript, Vue, React, Sass, HTML/CSS |
-| Backend | Node.js, PHP / Laravel, C# / .NET |
-| Data & infra | PostgreSQL, Docker, Terraform, DigitalOcean, Cloudflare, Vercel |
-| AI tooling | Claude Code, multi-agent workflows, MCP |
-
-<!-- TODO(avi): trim to what you'd happily be interviewed on -->
+| Backend | TypeScript, Node.js (NestJS, Express), REST, GraphQL, Python / FastAPI |
+| Data | MS SQL Server, Oracle PL/SQL, MongoDB, ElasticSearch, Priority ERP |
+| Frontend | React, Next.js, Vue 3, PWAs, Sass, Hebrew/RTL UI |
+| Delivery | Docker, GitHub Actions, AI coding agents (Claude Code, MCP) |
 
 <a id="practice"></a>
 
@@ -72,6 +70,8 @@ A run of design-to-code challenges built from Figma tokens with semantic HTML, S
 
 ## 05 / Contact
 
-[LinkedIn](https://www.linkedin.com/in/avi-koenig-67159620b/) <!-- · TODO(avi): personal site / email -->
+Open to senior backend or backend-leaning full-stack roles, remote-friendly.
+
+[Website](https://personal-site-mk2.vercel.app) · [Résumé](https://personal-site-mk2.vercel.app/resume) · [LinkedIn](https://www.linkedin.com/in/avi-koenig-67159620b/) · [Frontend Mentor](https://www.frontendmentor.io/profile/Avi-E-Koenig)
 
 <p align="center"><sub>Who gave this man a keyboard?!</sub></p>
