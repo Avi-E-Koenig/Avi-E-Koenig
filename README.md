@@ -22,7 +22,7 @@ My favourite kind of problem: walk into an existing system, understand how it re
 
 Lately I've been building **agentic development workflows**: several AI coding agents running in parallel across machines, coordinated with worktrees, CI gates and human review, so the speed goes up and the quality doesn't go down.
 
-**Flagship:** as the sole developer, I digitized a 50-year-old metal-cladding and CNC manufacturer over ~18 months: a Priority-ERP-integrated manufacturing execution system with a real-time Hebrew/RTL shop-floor PWA, CNC nesting with ERP write-back, OCR and barcode services, and CI/CD. It is now the system of record for ~50 people, from management to the shop floor. [Read the case study →](https://koenig.co.il/case-studies)
+**Flagship:** as the sole developer, I digitized a 50-year-old metal-cladding and CNC manufacturer over ~18 months: a Priority-ERP-integrated manufacturing execution system with a real-time Hebrew/RTL shop-floor PWA, CNC nesting with ERP write-back, OCR and barcode services, and CI/CD. It is now the system of record for ~50 people, from management to the shop floor. [Read the case study →](https://avi-koenig.dev/case-studies)
 
 <a id="shipped"></a>
 
@@ -72,6 +72,6 @@ A run of design-to-code challenges built from Figma tokens with semantic HTML, S
 
 Open to senior backend or backend-leaning full-stack roles, remote-friendly.
 
-[Website](https://koenig.co.il) · [Résumé](https://koenig.co.il/resume) · [LinkedIn](https://www.linkedin.com/in/avi-koenig/) · [Email](mailto:avi@koenig.co.il) · [Frontend Mentor](https://www.frontendmentor.io/profile/Avi-E-Koenig)
+[Website](https://avi-koenig.dev) · [Résumé](https://avi-koenig.dev/resume) · [LinkedIn](https://www.linkedin.com/in/avi-koenig/) · [Email](mailto:avi@koenig.co.il) · [Frontend Mentor](https://www.frontendmentor.io/profile/Avi-E-Koenig)
 
 <p align="center"><sub>Who gave this man a keyboard?!</sub></p>
