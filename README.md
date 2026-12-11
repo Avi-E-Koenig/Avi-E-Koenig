@@ -72,6 +72,6 @@ A run of design-to-code challenges built from Figma tokens with semantic HTML, S
 
 Open to senior backend or backend-leaning full-stack roles, remote-friendly.
 
-[Website](https://avi-koenig.dev) · [Résumé](https://avi-koenig.dev/resume) · [LinkedIn](https://www.linkedin.com/in/avi-koenig/) · [Email](mailto:avi@koenig.co.il) · [Frontend Mentor](https://www.frontendmentor.io/profile/Avi-E-Koenig)
+[Website](https://avi-koenig.dev) · [Résumé](https://avi-koenig.dev/resume) · [LinkedIn](https://www.linkedin.com/in/avi-koenig/) · [Email](mailto:owner@avi-koenig.dev) · [Frontend Mentor](https://www.frontendmentor.io/profile/Avi-E-Koenig)
 
 <p align="center"><sub>Who gave this man a keyboard?!</sub></p>
