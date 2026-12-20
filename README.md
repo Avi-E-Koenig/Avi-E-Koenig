@@ -1,7 +1,7 @@
 <!-- Avi-E-Koenig/Avi-E-Koenig profile README. Keep assets/ paths relative. -->
 
 <div align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Avi E. Koenig, senior backend-oriented full-stack developer: production systems, integrations and tools that fix real problems" />
+  <img src="./assets/hero.svg" width="100%" alt="Avi E. Koenig, Integration &amp; Implementation Engineer: backend, APIs and ERP systems that make complex business workflows simpler" />
 </div>
 
 <p align="center">
@@ -16,30 +16,36 @@
 
 ## 01 / About
 
-I'm a **senior backend-oriented full-stack developer** with 8+ years across product teams and consulting. I build and evolve production systems (internal products, integrations and legacy modernization) with a focus on correctness, maintainability and predictable delivery.
+I'm an **Integration & Implementation Engineer** with 9+ years of backend and full-stack work. I connect business systems (ERPs, APIs, internal tools and the people who use them) and turn messy workflows into software that's correct, maintainable and delivered predictably.
 
 My favourite kind of problem: walk into an existing system, understand how it really behaves, then improve it safely.
 
 Lately I've been building **agentic development workflows**: several AI coding agents running in parallel across machines, coordinated with worktrees, CI gates and human review, so the speed goes up and the quality doesn't go down.
 
-**Flagship:** as the sole developer, I digitized a 50-year-old metal-cladding and CNC manufacturer over ~18 months: a Priority-ERP-integrated manufacturing execution system with a real-time Hebrew/RTL shop-floor PWA, CNC nesting with ERP write-back, OCR and barcode services, and CI/CD. It is now the system of record for ~50 people, from management to the shop floor. [Read the case study →](https://avi-koenig.dev/case-studies)
+**Flagship:** as Full-Stack Engineer & Technical Lead at a metal-cladding and CNC manufacturer (2025–2026), I built a Priority-ERP-integrated manufacturing platform used daily by ~45 people, from management to the shop floor. It integrates an external cutting/nesting engine with ERP data (material waste down roughly 12–17%), adds an OCR-to-ERP supplier-document workflow, a Claude/MCP assistant for authorized reporting, and GitHub Actions CI/CD. I also managed and mentored a junior developer. [Read the case study →](https://avi-koenig.dev/case-studies)
 
 <a id="shipped"></a>
 
 ## 02 / Shipped
 
-### [Slack RTL](https://github.com/Avi-E-Koenig/slack-rtl) · Chrome extension + Windows patch
+### [Shearpath](https://github.com/Avi-E-Koenig/shearpath) · production-operations demo
 
-Slack detects Hebrew text, then forces it left-aligned anyway. Slack RTL undoes that and fixes the knock-on bidi bugs: lists, quotes, mentions and inline code all render correctly in mixed Hebrew/English messages.
+Trace every cut, from raw sheet to finished part: a demo of production-operations software for a fictional sheet-metal plant. Orders flow through shared cutting jobs, stock is tracked between stations, and every finished part traces back to its sheet. The design docs and ADRs show how I model a real operational domain and keep it correct under concurrency.
+
+`TypeScript` · `Node.js` · `PostgreSQL` · `Domain modeling` · `ADRs`
+
+### [Expense Splitter](https://github.com/Avi-E-Koenig/expense-splitter) · full-stack product
+
+Group expense splitting with flexible splits, multi-currency and settlements. Built end to end and deployed on Vercel with a Supabase backend.
+
+`Next.js` · `TypeScript` · `Supabase` · `Vercel`
+
+### [Slack RTL](https://chromewebstore.google.com/detail/slack-rtl/ikenkefhipmmoaacphjacneglpmbabjp) · Chrome extension
+
+Slack detects Hebrew text, then forces it left-aligned anyway. Slack RTL fixes that and the knock-on bidi bugs in lists, quotes, mentions and inline code.
 **[Add to Chrome →](https://chromewebstore.google.com/detail/slack-rtl/ikenkefhipmmoaacphjacneglpmbabjp)**
 
-`CSS` · `Chrome Extensions (MV3)` · `Electron patching` · `PowerShell`
-
-### [CNC Nesting Optimizer](https://github.com/Avi-E-Koenig/cnc-nesting-optimizer) · manufacturing tool
-
-Packs rectangular parts onto stock sheets to cut waste, then renders the cutting plan as a print-ready PDF. A standalone take on the nesting engine behind the factory system above.
-
-`Python` · `rectpack` · `PDF generation`
+`CSS` · `Chrome Extensions (MV3)` · `Electron patching`
 
 ### [Frontend Mentor practice](https://www.frontendmentor.io/profile/Avi-E-Koenig) · pixel-accurate UI
 
@@ -53,10 +59,11 @@ A run of design-to-code challenges built from Figma tokens with semantic HTML, S
 
 | Area | Tools |
 |---|---|
-| Backend | TypeScript, Node.js (NestJS, Express), REST, GraphQL, Python / FastAPI |
-| Data | MS SQL Server, Oracle PL/SQL, MongoDB, ElasticSearch, Priority ERP |
+| Integrations | REST, OData, GraphQL, Priority ERP, data synchronization, OCR pipelines |
+| Backend | TypeScript, Node.js (NestJS, Express), Python / FastAPI |
+| Data | MS SQL Server, PostgreSQL, Oracle PL/SQL, MongoDB, Elasticsearch |
 | Frontend | React, Next.js, Vue 3, PWAs, Sass, Hebrew/RTL UI |
-| Delivery | Docker, GitHub Actions, AI coding agents (Claude Code, MCP) |
+| Delivery & AI | GitHub Actions CI/CD, Docker, Jest/Vitest/Playwright, Claude API, MCP, Claude Code |
 
 <a id="practice"></a>
 
@@ -70,7 +77,7 @@ A run of design-to-code challenges built from Figma tokens with semantic HTML, S
 
 ## 05 / Contact
 
-Open to senior backend or backend-leaning full-stack roles, remote-friendly.
+Open to integration, implementation and backend engineering roles. Relocating to Brazil in February 2027; working remotely with international teams.
 
 [Website](https://avi-koenig.dev) · [Résumé](https://avi-koenig.dev/resume) · [LinkedIn](https://www.linkedin.com/in/avi-koenig/) · [Email](mailto:owner@avi-koenig.dev) · [Frontend Mentor](https://www.frontendmentor.io/profile/Avi-E-Koenig)
 
