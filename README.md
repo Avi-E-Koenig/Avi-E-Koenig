@@ -1,7 +1,7 @@
 <!-- Avi-E-Koenig/Avi-E-Koenig profile README. Keep assets/ paths relative. -->
 
 <div align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Avi E. Koenig, Integration &amp; Implementation Engineer: backend, APIs and ERP systems that make complex business workflows simpler" />
+  <img src="./assets/hero.svg" width="100%" alt="Avi Koenig, Integration &amp; Implementation Engineer: backend, APIs and ERP systems that make complex business workflows simpler" />
 </div>
 
 <p align="center">
